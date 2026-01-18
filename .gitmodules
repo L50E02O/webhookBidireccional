@@ -1,0 +1,6 @@
+[submodule "FORKASW_PROJ"]
+	path = FORKASW_PROJ
+	url = https://github.com/FortyTwo43/FORKASW_PROJ
+[submodule "arqui-pro"]
+	path = arqui-pro
+	url = https://github.com/D0G0X/arqui-pro
